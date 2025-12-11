@@ -1,0 +1,5 @@
+{
+  "name": "Mind-Melody BCI",
+  "description": "A React-based Brain-Computer Interface simulation dashboard for visualizing EEG signals and sonifying cognitive states using real-time DSP.",
+  "requestFramePermissions": []
+}
